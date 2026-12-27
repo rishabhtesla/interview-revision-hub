@@ -26,9 +26,9 @@ Status meanings:
 | MapLibre and GeoJSON | `react-typescript-geospatial` | Local GeoJSON and MapLibre lifecycle foundation published |
 | PostgreSQL, MySQL and query tuning | `databases-and-caching` | Relational/SQL/index foundation published; PostgreSQL/MySQL runtime labs planned |
 | Redis, DynamoDB, pgvector and Trino | `databases-and-caching` | Cache semantics and design foundation published; runtime integrations planned |
-| Docker and Kubernetes | `aws-devops` | Planned |
-| AWS and infrastructure as code | `aws-devops` | Planned |
-| GitLab CI, Maven, sbt, Sonar and JaCoCo | `aws-devops` | Planned |
+| Docker and Kubernetes | `aws-devops` | Container/Kubernetes manifest foundation published; runtime cluster lab planned |
+| AWS and infrastructure as code | `aws-devops` | CDK/CloudFormation synth foundation published; deployment lab planned |
+| GitLab CI, Maven, sbt, Sonar and JaCoCo | `aws-devops` | GitLab CI/Maven/CDK foundation published; Sonar/JaCoCo runtime gates planned |
 | LLM, RAG, Bedrock and LangChain | `genai-rag-mcp` | Planned |
 | Semantic search, reranking and evaluation | `genai-rag-mcp` | Planned |
 | MCP servers and clients | `genai-rag-mcp` | Planned |

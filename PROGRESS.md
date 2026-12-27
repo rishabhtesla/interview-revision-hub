@@ -30,6 +30,7 @@ Update this file after a revision session. Use evidence, not percentages based o
 | Data engineering | Spark and Flink foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 | Frontend | React, TypeScript and MapLibre foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 | Data stores | SQL and caching foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Delivery | AWS and DevOps foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 
 ## Session notes
 

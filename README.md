@@ -30,7 +30,7 @@ Each linked project acts as both a textbook and a laboratory. A topic is not con
 | `spark-flink-data-engineering` | Spark batch and Flink event-time foundations | Learning 10 foundation published |
 | `react-typescript-geospatial` | React, TypeScript, Tailwind, testing, MapLibre and GeoJSON | Learning 11 foundation published |
 | `databases-and-caching` | SQL, indexing, cache-aside, stampede, DynamoDB, pgvector and Trino concepts | Learning 12 foundation published |
-| `aws-devops` | Docker, Kubernetes, AWS, IaC, CI/CD and quality gates | Planned |
+| `aws-devops` | Docker, Kubernetes, GitLab CI, CDK and CloudFormation foundation | Learning 13 foundation published |
 | `genai-rag-mcp` | Embeddings, RAG, Bedrock, LangChain, evaluation and MCP | Planned |
 
 ## Curriculum principles
