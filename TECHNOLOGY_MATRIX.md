@@ -9,8 +9,8 @@ Status meanings:
 
 | Resume area | Planned owner | Current status |
 |---|---|---|
-| Java 8/11/17/21+ | `java-mastery` | Foundation in progress |
-| Concurrency, JMM and JVM tuning | `java-mastery` | Planned |
+| Java 8/11/17/21+ | `java-mastery` | Applied through Java 17; Java 11/21 chapters planned |
+| Concurrency, JMM and JVM tuning | `java-mastery` | Foundation for executors, locking, volatile and atomics; advanced/JVM planned |
 | DSA in Java and Scala | `dsa-java-scala` | Planned |
 | Scala 2.12 and Scala 3 | `scala-mastery` | Planned |
 | Python and FastAPI | `python-mastery` | Planned |

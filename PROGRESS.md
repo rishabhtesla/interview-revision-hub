@@ -9,6 +9,13 @@ Update this file after a revision session. Use evidence, not percentages based o
 | Java | Collections | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 | Java | Generics | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 | Java | Java 8 functional programming | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Java | Exceptions and error boundaries | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Java | Immutability and value objects | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Java | I/O and NIO.2 | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Java | Modern Java through Java 17 | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Java | JUnit 5 and Mockito | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Java | Concurrency foundations | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Java | JMM, volatile and atomics | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 
 ## Session notes
 
