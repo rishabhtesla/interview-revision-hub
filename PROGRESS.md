@@ -16,6 +16,10 @@ Update this file after a revision session. Use evidence, not percentages based o
 | Java | JUnit 5 and Mockito | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 | Java | Concurrency foundations | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 | Java | JMM, volatile and atomics | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Java | Reflection and annotations | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Java | CompletableFuture | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Java | Concurrent collections and locks | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Java | Java 11 HTTP client | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 
 ## Session notes
 
