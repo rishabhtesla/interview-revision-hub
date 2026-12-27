@@ -22,7 +22,7 @@ Each linked project acts as both a textbook and a laboratory. A topic is not con
 | `java-mastery` | Core Java, Java 8, modern Java, concurrency, JVM and testing | Milestone 1 started |
 | `dsa-java-scala` | 100-question Java/Scala interview DSA catalog | Learning 03 foundation: P001-P020 implemented |
 | `scala-mastery` | Scala 3 language, FP, type classes and concurrency | Learning 04 foundation published |
-| `python-mastery` | Python fundamentals through FastAPI and concurrency | Planned |
+| `python-mastery` | Python 3.12 through FastAPI, SQLite, asyncio and testing | Learning 05 foundation published |
 | `spring-backend-mastery` | Spring Core, Boot, MVC, JPA, security, REST, SOAP and Camel | Planned |
 | `spring-microservices-mastery` | Discovery, gateway, resilience, messaging, Saga and observability | Planned |
 | `event-driven-systems` | Kafka, RabbitMQ, SQS, CDC and delivery semantics | Planned |
@@ -47,6 +47,6 @@ Each linked project acts as both a textbook and a laboratory. A topic is not con
 
 The repositories already present under `Documents/Learning/github` remain reference sources. New canonical projects will not overwrite them. Check source licenses and retain attribution before reusing material.
 
-## Local-only milestone
+## Publishing status
 
-The new repositories are initially local. Creating or pushing public GitHub repositories is a separate, explicit step after review.
+The canonical learning projects are published as public repositories in the `rishabhtesla` account. Each repository README begins with its chronological learning number, so they remain distinguishable from unrelated personal projects.

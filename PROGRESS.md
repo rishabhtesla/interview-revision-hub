@@ -22,6 +22,7 @@ Update this file after a revision session. Use evidence, not percentages based o
 | Java | Java 11 HTTP client | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 | DSA Java/Scala | P001-P020 foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 | Scala | Scala 3 foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Python | Python to FastAPI foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 
 ## Session notes
 

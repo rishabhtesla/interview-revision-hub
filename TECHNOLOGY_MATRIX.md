@@ -13,7 +13,7 @@ Status meanings:
 | Concurrency, JMM and JVM tuning | `java-mastery` | Foundation for executors, locking, volatile and atomics; advanced/JVM planned |
 | DSA in Java and Scala | `dsa-java-scala` | Applied foundation: 20 bilingual interview problems; 100-problem catalog in progress |
 | Scala 2.12 and Scala 3 | `scala-mastery` | Scala 3 foundation published; Scala 2.12 compatibility planned |
-| Python and FastAPI | `python-mastery` | Planned |
+| Python and FastAPI | `python-mastery` | Foundation published: core Python, SQLite, asyncio, testing and FastAPI |
 | Spring Boot, MVC, JPA and Hibernate | `spring-backend-mastery` | Planned |
 | REST, SOAP and Apache Camel | `spring-backend-mastery` | Planned |
 | Eureka, Gateway and Config Server | `spring-microservices-mastery` | Planned |
