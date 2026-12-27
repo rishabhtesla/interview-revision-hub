@@ -20,7 +20,7 @@ Update this file after a revision session. Use evidence, not percentages based o
 | Java | CompletableFuture | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 | Java | Concurrent collections and locks | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 | Java | Java 11 HTTP client | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| DSA Java/Scala | Foundation patterns | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| DSA Java/Scala | P001-P020 foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 | Scala | Scala 3 foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 
 ## Session notes

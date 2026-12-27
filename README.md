@@ -20,7 +20,7 @@ Each linked project acts as both a textbook and a laboratory. A topic is not con
 | Repository | Purpose | Status |
 |---|---|---|
 | `java-mastery` | Core Java, Java 8, modern Java, concurrency, JVM and testing | Milestone 1 started |
-| `dsa-java-scala` | Pattern-based DSA implemented in Java and Scala | Learning 03 foundation published |
+| `dsa-java-scala` | 100-question Java/Scala interview DSA catalog | Learning 03 foundation: P001-P020 implemented |
 | `scala-mastery` | Scala 3 language, FP, type classes and concurrency | Learning 04 foundation published |
 | `python-mastery` | Python fundamentals through FastAPI and concurrency | Planned |
 | `spring-backend-mastery` | Spring Core, Boot, MVC, JPA, security, REST, SOAP and Camel | Planned |
