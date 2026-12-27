@@ -29,6 +29,7 @@ Update this file after a revision session. Use evidence, not percentages based o
 | Akka | Typed, supervision and Streams foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 | Data engineering | Spark and Flink foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 | Frontend | React, TypeScript and MapLibre foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Data stores | SQL and caching foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 
 ## Session notes
 

@@ -24,8 +24,8 @@ Status meanings:
 | Flink state, time, SQL and recovery | `spark-flink-data-engineering` | Event-time pipeline foundation published; durable recovery planned |
 | React, TypeScript, Vite and Tailwind | `react-typescript-geospatial` | React/TS/Vite/Tailwind foundation published |
 | MapLibre and GeoJSON | `react-typescript-geospatial` | Local GeoJSON and MapLibre lifecycle foundation published |
-| PostgreSQL, MySQL and query tuning | `databases-and-caching` | Planned |
-| Redis, DynamoDB, pgvector and Trino | `databases-and-caching` | Planned |
+| PostgreSQL, MySQL and query tuning | `databases-and-caching` | Relational/SQL/index foundation published; PostgreSQL/MySQL runtime labs planned |
+| Redis, DynamoDB, pgvector and Trino | `databases-and-caching` | Cache semantics and design foundation published; runtime integrations planned |
 | Docker and Kubernetes | `aws-devops` | Planned |
 | AWS and infrastructure as code | `aws-devops` | Planned |
 | GitLab CI, Maven, sbt, Sonar and JaCoCo | `aws-devops` | Planned |
