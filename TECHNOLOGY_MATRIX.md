@@ -20,8 +20,8 @@ Status meanings:
 | Resilience, Saga, outbox and idempotency | `spring-microservices-mastery` | Idempotency/outbox/Saga foundation published; Resilience4j planned |
 | Kafka, RabbitMQ, SQS and CDC | `event-driven-systems` | Kafka/delivery foundation published; RabbitMQ, SQS and CDC runtime labs planned |
 | Akka Actors, Streams, persistence and sharding | `akka-distributed-systems` | Typed/Streams foundation published; durable persistence and multi-node sharding planned |
-| Spark Core, SQL and Structured Streaming | `spark-flink-data-engineering` | Planned |
-| Flink state, time, SQL and recovery | `spark-flink-data-engineering` | Planned |
+| Spark Core, SQL and Structured Streaming | `spark-flink-data-engineering` | Local batch foundation published; streaming checkpoint lab planned |
+| Flink state, time, SQL and recovery | `spark-flink-data-engineering` | Event-time pipeline foundation published; durable recovery planned |
 | React, TypeScript, Vite and Tailwind | `react-typescript-geospatial` | Planned |
 | MapLibre and GeoJSON | `react-typescript-geospatial` | Planned |
 | PostgreSQL, MySQL and query tuning | `databases-and-caching` | Planned |

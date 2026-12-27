@@ -27,7 +27,7 @@ Each linked project acts as both a textbook and a laboratory. A topic is not con
 | `spring-microservices-mastery` | Boundaries, idempotency, outbox, Saga and failure tests | Learning 07 foundation published |
 | `event-driven-systems` | Kafka foundation, delivery semantics, idempotency, retry and DLT | Learning 08 foundation published |
 | `akka-distributed-systems` | Akka Typed, Streams, persistence and sharding | Learning 09 foundation published |
-| `spark-flink-data-engineering` | Batch/stream processing, state, time and recovery | Planned |
+| `spark-flink-data-engineering` | Spark batch and Flink event-time foundations | Learning 10 foundation published |
 | `react-typescript-geospatial` | React, TypeScript, testing, MapLibre and GeoJSON | Planned |
 | `databases-and-caching` | SQL, PostgreSQL, DynamoDB, Redis, pgvector and Trino | Planned |
 | `aws-devops` | Docker, Kubernetes, AWS, IaC, CI/CD and quality gates | Planned |
