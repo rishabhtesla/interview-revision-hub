@@ -19,7 +19,7 @@ Status meanings:
 | Eureka, Gateway and Config Server | `spring-microservices-mastery` | Reliability foundation published; Spring Cloud components planned |
 | Resilience, Saga, outbox and idempotency | `spring-microservices-mastery` | Idempotency/outbox/Saga foundation published; Resilience4j planned |
 | Kafka, RabbitMQ, SQS and CDC | `event-driven-systems` | Kafka/delivery foundation published; RabbitMQ, SQS and CDC runtime labs planned |
-| Akka Actors, Streams, persistence and sharding | `akka-distributed-systems` | Planned |
+| Akka Actors, Streams, persistence and sharding | `akka-distributed-systems` | Typed/Streams foundation published; durable persistence and multi-node sharding planned |
 | Spark Core, SQL and Structured Streaming | `spark-flink-data-engineering` | Planned |
 | Flink state, time, SQL and recovery | `spark-flink-data-engineering` | Planned |
 | React, TypeScript, Vite and Tailwind | `react-typescript-geospatial` | Planned |

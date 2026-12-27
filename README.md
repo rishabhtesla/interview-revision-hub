@@ -26,7 +26,7 @@ Each linked project acts as both a textbook and a laboratory. A topic is not con
 | `spring-backend-mastery` | Spring Core, Boot, MVC, JPA, security, REST, SOAP and Camel | Learning 06 foundation published |
 | `spring-microservices-mastery` | Boundaries, idempotency, outbox, Saga and failure tests | Learning 07 foundation published |
 | `event-driven-systems` | Kafka foundation, delivery semantics, idempotency, retry and DLT | Learning 08 foundation published |
-| `akka-distributed-systems` | Actors, Streams, persistence, clustering and sharding | Planned |
+| `akka-distributed-systems` | Akka Typed, Streams, persistence and sharding | Learning 09 foundation published |
 | `spark-flink-data-engineering` | Batch/stream processing, state, time and recovery | Planned |
 | `react-typescript-geospatial` | React, TypeScript, testing, MapLibre and GeoJSON | Planned |
 | `databases-and-caching` | SQL, PostgreSQL, DynamoDB, Redis, pgvector and Trino | Planned |
