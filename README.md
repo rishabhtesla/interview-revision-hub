@@ -1,4 +1,4 @@
-# Interview Revision Hub
+# Learning 01: Interview Revision Hub
 
 This repository is the navigation layer for a self-contained, runnable interview curriculum based on the technologies in Rishabh Pathak's resume.
 
