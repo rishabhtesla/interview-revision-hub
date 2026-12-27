@@ -21,6 +21,7 @@ Update this file after a revision session. Use evidence, not percentages based o
 | Java | Concurrent collections and locks | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 | Java | Java 11 HTTP client | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 | DSA Java/Scala | Foundation patterns | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Scala | Scala 3 foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 
 ## Session notes
 

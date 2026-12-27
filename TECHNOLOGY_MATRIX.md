@@ -12,7 +12,7 @@ Status meanings:
 | Java 8/11/17/21+ | `java-mastery` | Applied through Java 17; Java 11/21 chapters planned |
 | Concurrency, JMM and JVM tuning | `java-mastery` | Foundation for executors, locking, volatile and atomics; advanced/JVM planned |
 | DSA in Java and Scala | `dsa-java-scala` | Foundation published: five cross-language patterns |
-| Scala 2.12 and Scala 3 | `scala-mastery` | Planned |
+| Scala 2.12 and Scala 3 | `scala-mastery` | Scala 3 foundation published; Scala 2.12 compatibility planned |
 | Python and FastAPI | `python-mastery` | Planned |
 | Spring Boot, MVC, JPA and Hibernate | `spring-backend-mastery` | Planned |
 | REST, SOAP and Apache Camel | `spring-backend-mastery` | Planned |
