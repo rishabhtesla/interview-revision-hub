@@ -23,6 +23,9 @@ Update this file after a revision session. Use evidence, not percentages based o
 | DSA Java/Scala | P001-P020 foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 | Scala | Scala 3 foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 | Python | Python to FastAPI foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Event systems | Delivery and Kafka foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Spring | Backend foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Spring | Microservices reliability foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 
 ## Session notes
 

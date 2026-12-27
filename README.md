@@ -23,9 +23,9 @@ Each linked project acts as both a textbook and a laboratory. A topic is not con
 | `dsa-java-scala` | 100-question Java/Scala interview DSA catalog | Learning 03 foundation: P001-P020 implemented |
 | `scala-mastery` | Scala 3 language, FP, type classes and concurrency | Learning 04 foundation published |
 | `python-mastery` | Python 3.12 through FastAPI, SQLite, asyncio and testing | Learning 05 foundation published |
-| `spring-backend-mastery` | Spring Core, Boot, MVC, JPA, security, REST, SOAP and Camel | Planned |
-| `spring-microservices-mastery` | Discovery, gateway, resilience, messaging, Saga and observability | Planned |
-| `event-driven-systems` | Kafka, RabbitMQ, SQS, CDC and delivery semantics | Planned |
+| `spring-backend-mastery` | Spring Core, Boot, MVC, JPA, security, REST, SOAP and Camel | Learning 06 foundation published |
+| `spring-microservices-mastery` | Boundaries, idempotency, outbox, Saga and failure tests | Learning 07 foundation published |
+| `event-driven-systems` | Kafka foundation, delivery semantics, idempotency, retry and DLT | Learning 08 foundation published |
 | `akka-distributed-systems` | Actors, Streams, persistence, clustering and sharding | Planned |
 | `spark-flink-data-engineering` | Batch/stream processing, state, time and recovery | Planned |
 | `react-typescript-geospatial` | React, TypeScript, testing, MapLibre and GeoJSON | Planned |

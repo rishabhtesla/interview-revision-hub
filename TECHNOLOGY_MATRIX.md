@@ -14,11 +14,11 @@ Status meanings:
 | DSA in Java and Scala | `dsa-java-scala` | Applied foundation: 20 bilingual interview problems; 100-problem catalog in progress |
 | Scala 2.12 and Scala 3 | `scala-mastery` | Scala 3 foundation published; Scala 2.12 compatibility planned |
 | Python and FastAPI | `python-mastery` | Foundation published: core Python, SQLite, asyncio, testing and FastAPI |
-| Spring Boot, MVC, JPA and Hibernate | `spring-backend-mastery` | Planned |
+| Spring Boot, MVC, JPA and Hibernate | `spring-backend-mastery` | Foundation published: REST, JPA, transactions, tests, security and observability |
 | REST, SOAP and Apache Camel | `spring-backend-mastery` | Planned |
-| Eureka, Gateway and Config Server | `spring-microservices-mastery` | Planned |
-| Resilience, Saga, outbox and idempotency | `spring-microservices-mastery` | Planned |
-| Kafka, RabbitMQ, SQS and CDC | `event-driven-systems` | Planned |
+| Eureka, Gateway and Config Server | `spring-microservices-mastery` | Reliability foundation published; Spring Cloud components planned |
+| Resilience, Saga, outbox and idempotency | `spring-microservices-mastery` | Idempotency/outbox/Saga foundation published; Resilience4j planned |
+| Kafka, RabbitMQ, SQS and CDC | `event-driven-systems` | Kafka/delivery foundation published; RabbitMQ, SQS and CDC runtime labs planned |
 | Akka Actors, Streams, persistence and sharding | `akka-distributed-systems` | Planned |
 | Spark Core, SQL and Structured Streaming | `spark-flink-data-engineering` | Planned |
 | Flink state, time, SQL and recovery | `spark-flink-data-engineering` | Planned |
