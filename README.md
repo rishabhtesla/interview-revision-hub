@@ -1,0 +1,52 @@
+# Interview Revision Hub
+
+This repository is the navigation layer for a self-contained, runnable interview curriculum based on the technologies in Rishabh Pathak's resume.
+
+## Goal
+
+Each linked project acts as both a textbook and a laboratory. A topic is not considered learned until you can explain it, run it, modify it, break it, repair it, and pass its automated checks.
+
+## Start here
+
+1. Read [STUDY_METHOD.md](STUDY_METHOD.md).
+2. Review [CURRICULUM.md](CURRICULUM.md).
+3. Check the coverage status in [TECHNOLOGY_MATRIX.md](TECHNOLOGY_MATRIX.md).
+4. Run `./scripts/doctor` to inspect the local toolchain and project folders.
+5. Begin with the `java-mastery` repository.
+6. Record progress in [PROGRESS.md](PROGRESS.md).
+
+## Repository plan
+
+| Repository | Purpose | Status |
+|---|---|---|
+| `java-mastery` | Core Java, Java 8, modern Java, concurrency, JVM and testing | Milestone 1 started |
+| `dsa-java-scala` | Pattern-based DSA implemented in Java and Scala | Planned |
+| `scala-mastery` | Scala 3 language/FP plus Scala 2.12 compatibility | Planned |
+| `python-mastery` | Python fundamentals through FastAPI and concurrency | Planned |
+| `spring-backend-mastery` | Spring Core, Boot, MVC, JPA, security, REST, SOAP and Camel | Planned |
+| `spring-microservices-mastery` | Discovery, gateway, resilience, messaging, Saga and observability | Planned |
+| `event-driven-systems` | Kafka, RabbitMQ, SQS, CDC and delivery semantics | Planned |
+| `akka-distributed-systems` | Actors, Streams, persistence, clustering and sharding | Planned |
+| `spark-flink-data-engineering` | Batch/stream processing, state, time and recovery | Planned |
+| `react-typescript-geospatial` | React, TypeScript, testing, MapLibre and GeoJSON | Planned |
+| `databases-and-caching` | SQL, PostgreSQL, DynamoDB, Redis, pgvector and Trino | Planned |
+| `aws-devops` | Docker, Kubernetes, AWS, IaC, CI/CD and quality gates | Planned |
+| `genai-rag-mcp` | Embeddings, RAG, Bedrock, LangChain, evaluation and MCP | Planned |
+
+## Curriculum principles
+
+- **Mechanism before memorization:** explain how the feature works internally.
+- **One command to verify:** every project exposes a repeatable test command.
+- **Failure is part of the lesson:** each advanced topic includes a break/fix exercise.
+- **Comments explain why:** code comments document invariants, trade-offs and failure risks, not obvious syntax.
+- **Interview layers:** each topic has a short answer, a two-minute answer and a deep answer.
+- **Evidence over claims:** a resume technology maps to runnable code and tests.
+- **No hidden prerequisites:** required terms belong in a local glossary.
+
+## Existing repositories
+
+The repositories already present under `Documents/Learning/github` remain reference sources. New canonical projects will not overwrite them. Check source licenses and retain attribution before reusing material.
+
+## Local-only milestone
+
+The new repositories are initially local. Creating or pushing public GitHub repositories is a separate, explicit step after review.

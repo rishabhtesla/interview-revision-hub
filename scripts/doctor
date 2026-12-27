@@ -1,0 +1,33 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+LEARNING_ROOT="$(cd "$ROOT/.." && pwd)"
+
+printf 'Learning root: %s\n\n' "$LEARNING_ROOT"
+
+check_command() {
+  local command_name="$1"
+  if command -v "$command_name" >/dev/null 2>&1; then
+    printf '[ok]      %-12s %s\n' "$command_name" "$(command -v "$command_name")"
+  else
+    printf '[missing] %-12s\n' "$command_name"
+  fi
+}
+
+for command_name in git java mvn scala sbt python3 node npm docker; do
+  check_command "$command_name"
+done
+
+printf '\nCurriculum repositories:\n'
+for repository in java-mastery dsa-java-scala scala-mastery python-mastery spring-backend-mastery spring-microservices-mastery event-driven-systems akka-distributed-systems spark-flink-data-engineering react-typescript-geospatial databases-and-caching aws-devops genai-rag-mcp; do
+  if [[ -d "$LEARNING_ROOT/$repository" ]]; then
+    printf '[present] %s\n' "$repository"
+  else
+    printf '[planned] %s\n' "$repository"
+  fi
+done
+
+printf '\nNote: Java chapters currently target JDK 17. On macOS select it with:\n'
+printf '  export JAVA_HOME="$(/usr/libexec/java_home -v 17)"\n'
+printf '  export PATH="$JAVA_HOME/bin:$PATH"\n'

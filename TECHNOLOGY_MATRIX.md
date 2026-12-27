@@ -1,0 +1,34 @@
+# Technology Coverage Matrix
+
+Status meanings:
+
+- **Planned:** repository not started.
+- **Foundation:** basic runnable examples exist.
+- **Applied:** realistic implementation and tests exist.
+- **Interview-ready:** applied implementation, failure labs and revision material exist.
+
+| Resume area | Planned owner | Current status |
+|---|---|---|
+| Java 8/11/17/21+ | `java-mastery` | Foundation in progress |
+| Concurrency, JMM and JVM tuning | `java-mastery` | Planned |
+| DSA in Java and Scala | `dsa-java-scala` | Planned |
+| Scala 2.12 and Scala 3 | `scala-mastery` | Planned |
+| Python and FastAPI | `python-mastery` | Planned |
+| Spring Boot, MVC, JPA and Hibernate | `spring-backend-mastery` | Planned |
+| REST, SOAP and Apache Camel | `spring-backend-mastery` | Planned |
+| Eureka, Gateway and Config Server | `spring-microservices-mastery` | Planned |
+| Resilience, Saga, outbox and idempotency | `spring-microservices-mastery` | Planned |
+| Kafka, RabbitMQ, SQS and CDC | `event-driven-systems` | Planned |
+| Akka Actors, Streams, persistence and sharding | `akka-distributed-systems` | Planned |
+| Spark Core, SQL and Structured Streaming | `spark-flink-data-engineering` | Planned |
+| Flink state, time, SQL and recovery | `spark-flink-data-engineering` | Planned |
+| React, TypeScript, Vite and Tailwind | `react-typescript-geospatial` | Planned |
+| MapLibre and GeoJSON | `react-typescript-geospatial` | Planned |
+| PostgreSQL, MySQL and query tuning | `databases-and-caching` | Planned |
+| Redis, DynamoDB, pgvector and Trino | `databases-and-caching` | Planned |
+| Docker and Kubernetes | `aws-devops` | Planned |
+| AWS and infrastructure as code | `aws-devops` | Planned |
+| GitLab CI, Maven, sbt, Sonar and JaCoCo | `aws-devops` | Planned |
+| LLM, RAG, Bedrock and LangChain | `genai-rag-mcp` | Planned |
+| Semantic search, reranking and evaluation | `genai-rag-mcp` | Planned |
+| MCP servers and clients | `genai-rag-mcp` | Planned |
