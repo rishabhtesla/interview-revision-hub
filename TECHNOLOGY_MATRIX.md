@@ -22,8 +22,8 @@ Status meanings:
 | Akka Actors, Streams, persistence and sharding | `akka-distributed-systems` | Typed/Streams foundation published; durable persistence and multi-node sharding planned |
 | Spark Core, SQL and Structured Streaming | `spark-flink-data-engineering` | Local batch foundation published; streaming checkpoint lab planned |
 | Flink state, time, SQL and recovery | `spark-flink-data-engineering` | Event-time pipeline foundation published; durable recovery planned |
-| React, TypeScript, Vite and Tailwind | `react-typescript-geospatial` | Planned |
-| MapLibre and GeoJSON | `react-typescript-geospatial` | Planned |
+| React, TypeScript, Vite and Tailwind | `react-typescript-geospatial` | React/TS/Vite/Tailwind foundation published |
+| MapLibre and GeoJSON | `react-typescript-geospatial` | Local GeoJSON and MapLibre lifecycle foundation published |
 | PostgreSQL, MySQL and query tuning | `databases-and-caching` | Planned |
 | Redis, DynamoDB, pgvector and Trino | `databases-and-caching` | Planned |
 | Docker and Kubernetes | `aws-devops` | Planned |

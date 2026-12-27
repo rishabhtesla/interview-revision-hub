@@ -28,6 +28,7 @@ Update this file after a revision session. Use evidence, not percentages based o
 | Spring | Microservices reliability foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 | Akka | Typed, supervision and Streams foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 | Data engineering | Spark and Flink foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Frontend | React, TypeScript and MapLibre foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 
 ## Session notes
 
