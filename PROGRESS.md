@@ -31,6 +31,7 @@ Update this file after a revision session. Use evidence, not percentages based o
 | Frontend | React, TypeScript and MapLibre foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 | Data stores | SQL and caching foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 | Delivery | AWS and DevOps foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| GenAI | RAG, Bedrock, LangChain and MCP foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 
 ## Session notes
 

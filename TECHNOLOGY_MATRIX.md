@@ -29,6 +29,6 @@ Status meanings:
 | Docker and Kubernetes | `aws-devops` | Container/Kubernetes manifest foundation published; runtime cluster lab planned |
 | AWS and infrastructure as code | `aws-devops` | CDK/CloudFormation synth foundation published; deployment lab planned |
 | GitLab CI, Maven, sbt, Sonar and JaCoCo | `aws-devops` | GitLab CI/Maven/CDK foundation published; Sonar/JaCoCo runtime gates planned |
-| LLM, RAG, Bedrock and LangChain | `genai-rag-mcp` | Planned |
-| Semantic search, reranking and evaluation | `genai-rag-mcp` | Planned |
-| MCP servers and clients | `genai-rag-mcp` | Planned |
+| LLM, RAG, Bedrock and LangChain | `genai-rag-mcp` | Local RAG/Bedrock-adapter/LangChain foundation published; no live Bedrock invocation |
+| Semantic search, reranking and evaluation | `genai-rag-mcp` | Local TF-IDF retrieval, authorization filtering, reranking and offline metrics foundation published; pgvector runtime lab planned |
+| MCP servers and clients | `genai-rag-mcp` | Official MCP 2.x server/client foundation published; production identity and transport deployment planned |
