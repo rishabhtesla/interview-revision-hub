@@ -1,65 +1,47 @@
 # Progress Tracker
 
-Update this file after a revision session. Use evidence, not percentages based only on reading.
+Use this hub only for cross-project milestones. Each canonical repository now contains a more granular `PROGRESS.md` or equivalent tracker. Mark evidence, not reading time.
 
-| Track | Chapter | Read | Ran | Broke/fixed | Exercise | Explained aloud | Next review |
+| Track | Learning block | Read | Ran/tests | Broke/fixed | Exercise/design | Explained aloud | Next review |
 |---|---|---:|---:|---:|---:|---:|---|
-| Java | Language basics | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Java | OOP and SOLID | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Java | Collections | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Java | Generics | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Java | Java 8 functional programming | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Java | Exceptions and error boundaries | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Java | Immutability and value objects | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Java | I/O and NIO.2 | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Java | Modern Java through Java 17 | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Java | JUnit 5 and Mockito | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Java | Concurrency foundations | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Java | JMM, volatile and atomics | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Java | Reflection and annotations | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Java | CompletableFuture | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Java | Concurrent collections and locks | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Java | Java 11 HTTP client | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Java | Core language deep dive and collections internals | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Java | Java 8–21 platform and migration | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Java | Design patterns and JDBC transaction boundaries | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Java | Coordination primitives, executors and ThreadLocal | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Java | Virtual-thread guidance, JVM class loading and memory | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Java | GC diagnostics, security, Maven/JMH and senior scenarios | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| DSA Java/Scala | P001-P020 foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Scala | Scala 3 foundation, syntax, ADTs and collections | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Scala | OOP, language mechanics and recursion | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Scala | Functional collections, laziness and monads | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Scala | Advanced types and abstractions | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Scala | JVM threads, Futures and Promises | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Python | Python to FastAPI foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Event systems | Delivery and Kafka foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Spring | Backend foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Spring | Microservices reliability foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Akka | Typed protocols, behavior, children and actor runtime | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Akka | TestKit, probes, timing, lifecycle and watch | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Akka | Ask, timers, stash, routers and dispatchers | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Akka | State machines, supervision and backoff | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Data engineering | Spark RDDs and Pair RDD exercises | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Data engineering | Spark SQL, DataFrames and Datasets | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Data engineering | Spark MLlib and GraphX | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Data engineering | Spark runtime, cluster submission and performance | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Data engineering | DStreams, Structured Streaming and Flink | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Frontend | React, TypeScript and MapLibre foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Data stores | SQL and caching foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Delivery | AWS and DevOps foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| GenAI | RAG, Bedrock, LangChain and MCP foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Java | 30-chapter Java/JVM senior path | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| DSA Java/Scala | Runnable P001–P020 foundations | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| DSA Java/Scala | Written P021–P100 patterns and senior designs | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Scala | Scala 3 fundamentals, advanced types, and JVM concurrency | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Python | Runnable language/FastAPI foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Python | Advanced async, data, API, quality, delivery, and scenarios | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Spring Backend | Runnable single-service foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Spring Backend | Production data, API, security, cache, operations, and CI guides | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Spring Microservices | Canonical Masterclass foundation and distributed workflow reasoning | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Event systems | Delivery/Kafka runnable foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Event systems | Schema, retries/DLT, broker selection, capacity, and scenarios | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Akka | Typed actors, lifecycle, runtime patterns, Streams, and recovery | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Data engineering | Spark/Flink foundation and advanced Spark interview path | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| React/TypeScript | Local UI/geospatial foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| React/TypeScript | Runtime boundaries, accessibility, performance, offline, and scenarios | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Databases/caching | H2/JDBC/cache foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Databases/caching | SQL plans, MVCC, distributed data, vector, analytics, and scenarios | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| AWS/DevOps | Local/synth foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| AWS/DevOps | Identity, network, SRE, IaC, platform operations, and scenarios | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| GenAI/RAG/MCP | Deterministic local RAG/MCP foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| GenAI/RAG/MCP | Evaluation, retrieval lifecycle, adversarial security, LLMOps, and scenarios | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 
-## Session notes
+## Revision cycle
 
-Use this template:
+1. Review the same block after one day, one week, and one month.
+2. Before an interview, choose a block's senior playbook and answer three prompts without notes.
+3. Reopen only the specific source chapter/guide whose mechanism, failure mode, or trade-off you could not explain.
+4. Do not mark a written guide as a completed production lab. The material state in each coverage map is intentional.
+
+## Session note template
 
 ```text
 Date:
-Topic:
-What I implemented:
-What failed:
-What I misunderstood:
-What I can now explain:
+Repository and block:
+What I ran or read:
+What I changed/broke:
+What I can explain in 30 seconds:
+What I can defend for two minutes:
+What operational or failure boundary I still need to revisit:
 Next review date:
 ```

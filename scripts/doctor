@@ -20,7 +20,7 @@ for command_name in git java mvn scala sbt python3 node npm docker; do
 done
 
 printf '\nCurriculum repositories:\n'
-for repository in java-mastery dsa-java-scala scala-mastery python-mastery spring-backend-mastery spring-microservices-mastery event-driven-systems akka-distributed-systems spark-flink-data-engineering react-typescript-geospatial databases-and-caching aws-devops genai-rag-mcp; do
+for repository in java-mastery dsa-java-scala scala-mastery python-mastery spring-backend-mastery spring-microservices-masterclass event-driven-systems akka-distributed-systems spark-flink-data-engineering react-typescript-geospatial databases-and-caching aws-devops genai-rag-mcp; do
   if [[ -d "$LEARNING_ROOT/$repository" ]]; then
     printf '[present] %s\n' "$repository"
   else
