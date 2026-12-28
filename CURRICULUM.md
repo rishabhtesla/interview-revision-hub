@@ -3,20 +3,15 @@
 ## Track dependencies
 
 ```text
-Java Mastery ──┬──> DSA Java/Scala ──> Scala Mastery
+Java Mastery ──┬──> DSA Java/Scala ──> Scala Mastery ──> Spark/Akka
                └──> Spring Backend ──> Spring Microservices
-
 Python Mastery ──────────────────────> GenAI/RAG/MCP
-
 Event-Driven Systems ──┬──> Spring Microservices
                        ├──> Akka Distributed Systems
                        └──> Spark/Flink Data Engineering
-
 React/TypeScript ────────────────────> Full-stack capstones
-
 Databases/Caching ──┬──> Backend and Microservices
                     └──> GenAI/RAG/MCP
-
 AWS/DevOps supports every deployment track.
 ```
 
@@ -25,14 +20,14 @@ AWS/DevOps supports every deployment track.
 ### Milestone 1: Curriculum foundation and Java
 
 - Create the common textbook format.
-- Cover Java basics, OOP/SOLID, collections, generics and Java 8 functional programming.
+- Cover Java basics, OOP/SOLID, collections, generics, Java 8 functional programming, testing and concurrency.
 - Establish Maven, JUnit 5 and repeatable scripts.
 
 ### Milestone 2: Coding interviews and Scala
 
-- Build a shared test-vector DSA repository.
-- Implement the core patterns in Java and Scala.
-- Build Scala language and functional-programming foundations.
+- Build a shared test-vector DSA repository and implement interview patterns in Java and Scala.
+- Expand [Scala Mastery](https://github.com/rishabhtesla/scala-mastery) from values and types through OOP, inheritance/traits, collections, functions, laziness, ADTs, type classes, Scala 3 syntax, variance, path-dependent and higher-kinded types, and JVM concurrency.
+- Keep Scala 3 language lessons separate from Scala 2.12 Spark binary dependencies.
 
 ### Milestone 3: Application development
 
@@ -43,11 +38,13 @@ AWS/DevOps supports every deployment track.
 
 - Build Spring microservices progressively.
 - Teach Kafka, RabbitMQ, SQS, delivery semantics and CDC.
-- Build Akka Streams, persistence, Cluster and Cluster Sharding labs.
+- Expand [Akka Distributed Systems](https://github.com/rishabhtesla/akka-distributed-systems) from actor protocols and behaviors through child actors, supervision, TestKit, lifecycle/watch, timers, ask, stash, routers, dispatchers/mailboxes, Typed state machines, backoff, Streams, persistence and sharding.
+- Keep multi-node cluster and durable journal labs separate from local actor examples.
 
 ### Milestone 5: Data, storage and frontend
 
-- Build Spark and Flink processing over a shared event domain.
+- Expand [Spark/Flink Data Engineering](https://github.com/rishabhtesla/spark-flink-data-engineering) from RDDs and pair aggregations through DataFrames/Datasets/SQL, MLlib recommendations/regression/trees, GraphX/Pregel, DStreams versus Structured Streaming, cluster submission, memory, AQE, skew and partition tuning.
+- Continue Flink event time, windows, state, checkpoints and recovery.
 - Build a React/TypeScript geospatial dashboard.
 - Add SQL, indexing, Redis, DynamoDB, pgvector and Trino labs.
 

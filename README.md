@@ -21,17 +21,25 @@ Each linked project acts as both a textbook and a laboratory. A topic is not con
 |---|---|---|
 | `java-mastery` | Core Java, Java 8, modern Java, concurrency, JVM and testing | Milestone 1 started |
 | `dsa-java-scala` | 100-question Java/Scala interview DSA catalog | Learning 03 foundation: P001-P020 implemented |
-| `scala-mastery` | Scala 3 language, FP, type classes and concurrency | Learning 04 foundation published |
+| [`scala-mastery`](https://github.com/rishabhtesla/scala-mastery) | Scala 3 language, OOP, FP, advanced types, collections and JVM concurrency | Learning 04 detailed course expanded; Scala 2.12 interop remains planned |
 | `python-mastery` | Python 3.12 through FastAPI, SQLite, asyncio and testing | Learning 05 foundation published |
 | `spring-backend-mastery` | Spring Core, Boot, MVC, JPA, security, REST, SOAP and Camel | Learning 06 foundation published |
 | `spring-microservices-mastery` | Boundaries, idempotency, outbox, Saga and failure tests | Learning 07 foundation published |
 | `event-driven-systems` | Kafka foundation, delivery semantics, idempotency, retry and DLT | Learning 08 foundation published |
-| `akka-distributed-systems` | Akka Typed, Streams, persistence and sharding | Learning 09 foundation published |
-| `spark-flink-data-engineering` | Spark batch and Flink event-time foundations | Learning 10 foundation published |
+| [`akka-distributed-systems`](https://github.com/rishabhtesla/akka-distributed-systems) | Akka Typed basics, protocols, TestKit, lifecycle, runtime patterns, Streams, persistence and sharding | Learning 09 course expanded; durable journal and multi-node cluster labs remain planned |
+| [`spark-flink-data-engineering`](https://github.com/rishabhtesla/spark-flink-data-engineering) | Spark RDD/SQL, MLlib, GraphX, streaming/performance plus Flink | Learning 10 course expanded; EMR, durable streaming and production cluster labs remain planned |
 | `react-typescript-geospatial` | React, TypeScript, Tailwind, testing, MapLibre and GeoJSON | Learning 11 foundation published |
 | `databases-and-caching` | SQL, indexing, cache-aside, stampede, DynamoDB, pgvector and Trino concepts | Learning 12 foundation published |
 | `aws-devops` | Docker, Kubernetes, GitLab CI, CDK and CloudFormation foundation | Learning 13 foundation published |
 | [`genai-rag-mcp`](https://github.com/rishabhtesla/genai-rag-mcp) | Embeddings, RAG, Bedrock, LangChain, evaluation and MCP | Learning 14 foundation published |
+
+## Detailed course maps
+
+- [Scala syllabus coverage](https://github.com/rishabhtesla/scala-mastery/blob/main/COURSE_COVERAGE.md): basics, OOP, functional collections/laziness, type abstractions, JVM concurrency.
+- [Akka syllabus coverage](https://github.com/rishabhtesla/akka-distributed-systems/blob/main/COURSE_COVERAGE.md): actor fundamentals, TestKit/lifecycle, runtime patterns, state machines/backoff, and distributed-system topics.
+- [Spark syllabus coverage](https://github.com/rishabhtesla/spark-flink-data-engineering/blob/main/COURSE_COVERAGE.md): RDDs, SQL/Datasets, MLlib, GraphX, cluster submission, performance, and streaming.
+
+These maps distinguish written lessons and local examples from remaining cloud/multi-node runtime labs.
 
 ## Curriculum principles
 

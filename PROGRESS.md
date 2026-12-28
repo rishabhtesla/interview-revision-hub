@@ -21,13 +21,24 @@ Update this file after a revision session. Use evidence, not percentages based o
 | Java | Concurrent collections and locks | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 | Java | Java 11 HTTP client | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 | DSA Java/Scala | P001-P020 foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Scala | Scala 3 foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Scala | Scala 3 foundation, syntax, ADTs and collections | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Scala | OOP, language mechanics and recursion | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Scala | Functional collections, laziness and monads | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Scala | Advanced types and abstractions | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Scala | JVM threads, Futures and Promises | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 | Python | Python to FastAPI foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 | Event systems | Delivery and Kafka foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 | Spring | Backend foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 | Spring | Microservices reliability foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Akka | Typed, supervision and Streams foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
-| Data engineering | Spark and Flink foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Akka | Typed protocols, behavior, children and actor runtime | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Akka | TestKit, probes, timing, lifecycle and watch | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Akka | Ask, timers, stash, routers and dispatchers | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Akka | State machines, supervision and backoff | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Data engineering | Spark RDDs and Pair RDD exercises | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Data engineering | Spark SQL, DataFrames and Datasets | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Data engineering | Spark MLlib and GraphX | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Data engineering | Spark runtime, cluster submission and performance | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Data engineering | DStreams, Structured Streaming and Flink | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 | Frontend | React, TypeScript and MapLibre foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 | Data stores | SQL and caching foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 | Delivery | AWS and DevOps foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
