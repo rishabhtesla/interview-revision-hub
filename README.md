@@ -12,14 +12,14 @@ Each linked project acts as both a textbook and a laboratory. A topic is not con
 2. Review [CURRICULUM.md](CURRICULUM.md).
 3. Check the coverage status in [TECHNOLOGY_MATRIX.md](TECHNOLOGY_MATRIX.md).
 4. Run `./scripts/doctor` to inspect the local toolchain and project folders.
-5. Begin with the `java-mastery` repository.
+5. Begin with [java-mastery](https://github.com/rishabhtesla/java-mastery), using its [7-year coverage map](https://github.com/rishabhtesla/java-mastery/blob/main/COURSE_COVERAGE_7_YEARS.md).
 6. Record progress in [PROGRESS.md](PROGRESS.md).
 
 ## Repository plan
 
 | Repository | Purpose | Status |
 |---|---|---|
-| `java-mastery` | Core Java, Java 8, modern Java, concurrency, JVM and testing | Milestone 1 started |
+| [`java-mastery`](https://github.com/rishabhtesla/java-mastery) | Core Java, modern Java, design, JDBC, concurrency, JVM, security, testing, and senior troubleshooting | Learning 02 detailed course expanded through 30 chapters; Java 21 runtime labs remain version-specific |
 | `dsa-java-scala` | 100-question Java/Scala interview DSA catalog | Learning 03 foundation: P001-P020 implemented |
 | [`scala-mastery`](https://github.com/rishabhtesla/scala-mastery) | Scala 3 language, OOP, FP, advanced types, collections and JVM concurrency | Learning 04 detailed course expanded; Scala 2.12 interop remains planned |
 | `python-mastery` | Python 3.12 through FastAPI, SQLite, asyncio and testing | Learning 05 foundation published |
@@ -35,6 +35,7 @@ Each linked project acts as both a textbook and a laboratory. A topic is not con
 
 ## Detailed course maps
 
+- [Java 7-year coverage](https://github.com/rishabhtesla/java-mastery/blob/main/COURSE_COVERAGE_7_YEARS.md): language, collections, Java versions, JDBC, concurrency, JVM, GC, security, build quality, and senior scenarios.
 - [Scala syllabus coverage](https://github.com/rishabhtesla/scala-mastery/blob/main/COURSE_COVERAGE.md): basics, OOP, functional collections/laziness, type abstractions, JVM concurrency.
 - [Akka syllabus coverage](https://github.com/rishabhtesla/akka-distributed-systems/blob/main/COURSE_COVERAGE.md): actor fundamentals, TestKit/lifecycle, runtime patterns, state machines/backoff, and distributed-system topics.
 - [Spark syllabus coverage](https://github.com/rishabhtesla/spark-flink-data-engineering/blob/main/COURSE_COVERAGE.md): RDDs, SQL/Datasets, MLlib, GraphX, cluster submission, performance, and streaming.

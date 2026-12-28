@@ -20,6 +20,12 @@ Update this file after a revision session. Use evidence, not percentages based o
 | Java | CompletableFuture | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 | Java | Concurrent collections and locks | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 | Java | Java 11 HTTP client | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Java | Core language deep dive and collections internals | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Java | Java 8–21 platform and migration | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Java | Design patterns and JDBC transaction boundaries | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Java | Coordination primitives, executors and ThreadLocal | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Java | Virtual-thread guidance, JVM class loading and memory | ☐ | ☐ | ☐ | ☐ | ☐ | — |
+| Java | GC diagnostics, security, Maven/JMH and senior scenarios | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 | DSA Java/Scala | P001-P020 foundation | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 | Scala | Scala 3 foundation, syntax, ADTs and collections | ☐ | ☐ | ☐ | ☐ | ☐ | — |
 | Scala | OOP, language mechanics and recursion | ☐ | ☐ | ☐ | ☐ | ☐ | — |

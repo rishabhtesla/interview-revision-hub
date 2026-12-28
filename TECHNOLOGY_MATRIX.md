@@ -9,8 +9,8 @@ Status meanings:
 
 | Resume area | Planned owner | Current status |
 |---|---|---|
-| Java 8/11/17/21+ | `java-mastery` | Applied through Java 17; Java 11/21 chapters planned |
-| Concurrency, JMM and JVM tuning | `java-mastery` | Foundation for executors, locking, volatile and atomics; advanced/JVM planned |
+| Java 8/11/17/21+ | [`java-mastery`](https://github.com/rishabhtesla/java-mastery) | Detailed written coverage through Java 21 guidance; executable baseline is Java 17, with Java 21 runtime labs intentionally separate |
+| Concurrency, JMM and JVM tuning | `java-mastery` | Applied local examples for executors, locking, volatile, atomics, JDBC boundaries, and security; GC/JFR/virtual-thread production labs remain planned |
 | DSA in Java and Scala | `dsa-java-scala` | Applied foundation: 20 bilingual interview problems; 100-problem catalog in progress |
 | Scala 2.12 and Scala 3 | [`scala-mastery`](https://github.com/rishabhtesla/scala-mastery) | Scala 3 course expanded through OOP, FP/laziness, advanced types, Futures and JVM concurrency; Scala 2.12/2.13 interop still planned |
 | Python and FastAPI | `python-mastery` | Foundation published: core Python, SQLite, asyncio, testing and FastAPI |

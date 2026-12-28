@@ -20,7 +20,8 @@ AWS/DevOps supports every deployment track.
 ### Milestone 1: Curriculum foundation and Java
 
 - Create the common textbook format.
-- Cover Java basics, OOP/SOLID, collections, generics, Java 8 functional programming, testing and concurrency.
+- Cover Java language semantics, OOP/SOLID, collections/generics, streams, time APIs, I/O, errors, testing, and build foundations.
+- Expand [Java Mastery](https://github.com/rishabhtesla/java-mastery) through design patterns, JDBC transactions, concurrency coordination/executors, Java 21 guidance, class loading, GC/JFR diagnostics, security, Maven/JMH, and senior incident scenarios.
 - Establish Maven, JUnit 5 and repeatable scripts.
 
 ### Milestone 2: Coding interviews and Scala
